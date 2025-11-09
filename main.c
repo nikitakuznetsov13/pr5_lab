@@ -19,19 +19,12 @@ int main() {
         switch (choice) {
             case 1:
                 printf("Загрузка библиотеки для работы с массивом...\n");
-                #ifdef _WIN32
-                    LoadRun("./array.dll");
-                #else
-                    LoadRun("./libarray.so");
-                #endif
+                LoadRun("./array.dll");
                 break;
             case 2:
                 printf("Загрузка библиотеки для работы с матрицей...\n");
-                #ifdef _WIN32
-                    LoadRun("./matrix.dll");
-                #else
-                    LoadRun("./libmatrix.so");
-                #endif
+                LoadRun("./matrix.dll");
+
                 break;
             case 3:
                 printf("Выход...\n");
